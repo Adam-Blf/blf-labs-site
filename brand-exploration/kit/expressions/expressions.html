@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expressions Erlen</title>
+<style>
+  @font-face { font-family: "Barlow"; src: url("../../../public/fonts/barlow-400-latin.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Barlow Condensed"; src: url("../../../public/fonts/barlow-condensed-800-latin.woff2") format("woff2"); font-weight: 800; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #f3f4f6; color: #0b0e13; font-family: "Barlow", system-ui, sans-serif; padding: 48px; width: 1400px; }
+  h1 { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 44px; text-transform: uppercase; }
+  .sub { color: #454b56; font-size: 18px; margin: 6px 0 32px; max-width: 80ch; }
+  .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .col { background: #fff; border-radius: 6px; border: 1px solid #d9dce1; padding: 28px; }
+  .col.ref { background: #e9eaed; }
+  .big { width: 100%; aspect-ratio: 1; display: block; }
+  .small { display: flex; gap: 22px; align-items: end; margin: 18px 0; }
+  .small img:nth-child(1) { width: 48px; } .small img:nth-child(2) { width: 32px; } .small img:nth-child(3) { width: 24px; }
+  h2 { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 26px; text-transform: uppercase; }
+  .tag { display: inline-block; font-family: "Barlow Condensed", sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; font-size: 13px; background: #0b0e13; color: #f3f4f6; padding: 3px 8px; border-radius: 4px; margin-bottom: 8px; }
+  .tag.v { background: #7a2fa3; color: #fff; }
+  .tag.g { background: #aeb5c0; color: #0b0e13; }
+  p { color: #454b56; font-size: 16px; margin-top: 8px; line-height: 1.5; }
+</style>
+</head>
+<body>
+  <h1>Erlen, deux expressions</h1>
+  <p class="sub">La version validée reste la référence. La variante au sourcil levé est propre à Erlen : elle évite de partager avec Pépin (Helio) la même grammaire œil ouvert, clin d'œil, sourire.</p>
+  <div class="row">
+    <div class="col">
+      <span class="tag">Validée</span>
+      <img class="big" src="erlen-expression-validee.svg" alt="Erlen, expression validée">
+      <div class="small"><img src="../master/erlen-symbole-petite-taille.svg" alt=""><img src="../master/erlen-symbole-petite-taille.svg" alt=""><img src="../master/erlen-symbole-petite-taille.svg" alt=""></div>
+      <h2>Clin d'œil</h2>
+      <p>Bouchon penché, œil de côté, clin d'œil, sourire en coin. C'est l'expression qu'Adam a vue et choisie.</p>
+    </div>
+    <div class="col">
+      <span class="tag v">Variante proposée</span>
+      <img class="big" src="erlen-expression-sourcil.svg" alt="Erlen, sourcil levé">
+      <div class="small"><img src="erlen-expression-sourcil.svg" alt=""><img src="erlen-expression-sourcil.svg" alt=""><img src="erlen-expression-sourcil.svg" alt=""></div>
+      <h2>Sourcil levé</h2>
+      <p>Deux yeux en biais, un sourcil levé, le même sourire en coin. Plus malicieux, et sans clin d'œil, donc distinct de Pépin. Le sourcil se perd sous 32 px : la coupe petite taille resterait celle du clin d'œil.</p>
+    </div>
+    <div class="col ref">
+      <span class="tag g">Référence, Helio</span>
+      <img class="big" src="../../../../Helio%20-%20PRD/logo-exploration/kit/master/helio-symbole.svg" alt="Pépin, mascotte d'Helio">
+      <div class="small"><img src="../../../../Helio%20-%20PRD/logo-exploration/kit/master/helio-symbole.svg" alt=""><img src="../../../../Helio%20-%20PRD/logo-exploration/kit/master/helio-symbole.svg" alt=""><img src="../../../../Helio%20-%20PRD/logo-exploration/kit/master/helio-symbole.svg" alt=""></div>
+      <h2>Pépin</h2>
+      <p>Clin d'œil, œil ouvert sans pupille, sourire. La silhouette (fleur) diffère d'Erlen, mais le visage partage la même grammaire que la version validée.</p>
+    </div>
+  </div>
+</body>
+</html>

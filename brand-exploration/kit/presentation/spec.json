@@ -1,0 +1,41 @@
+{
+  "brand": "BLF Lab's",
+  "tagline": "Studio de développement indépendant, Île-de-France",
+  "brief": "Sites, applications et jeux pour TPE, PME, startups et joueurs. Un développeur fiable et créatif, qui remet les clés au client. La mascotte Erlen porte le caractère : malicieux et enthousiaste.",
+  "adjectives": ["fiable", "sérieux", "ludique", "malicieux"],
+  "criteria": "Lisible en icône d'app et à 16 px, vit en une couleur et en inversé, aucun cliché de labo ni de studio dev.",
+  "mockups": ["business-card", "website", "sticker", "app-icon", "favicon-tab", "social"],
+  "nav": ["Services", "Tarifs", "Méthode", "Réalisations", "Contact"],
+  "brand_color": "#7a2fa3",
+  "tile_color": "#0b0e13",
+  "greyscale": false,
+  "final": true,
+  "designer": "BLF Lab's",
+  "round": 4,
+  "concepts": [
+    {
+      "name": "Erlen",
+      "symbol": "../master/erlen-symbole.svg",
+      "lockup": "../lockups/blf-labs-horizontal.svg",
+      "stacked": "../lockups/blf-labs-empile.svg",
+      "avatar": "../master/erlen-symbole-petite-taille.svg",
+      "symbol_on_tile": "../master/erlen-symbole-inverse.svg",
+      "symbol_on_dark": "../master/erlen-symbole-inverse.svg",
+      "lockup_on_dark": "../lockups/blf-labs-horizontal-inverse.svg",
+      "stacked_on_dark": "../lockups/blf-labs-empile-inverse.svg",
+      "stacked_on_tile": "../lockups/blf-labs-empile-inverse.svg",
+      "idea": "La fiole devient un personnage : bouchon penché comme une casquette, œil de côté, clin d'œil.",
+      "rationale": [
+        "Garde la fiole qu'Adam aime, sans bulles, sans liquide, sans savant fou",
+        "Une tête pleine et simple, lisible en icône d'app",
+        "Malicieux par le bouchon et le clin d'œil, enthousiaste par le sourire"
+      ]
+    }
+  ],
+  "recommendation": "Erlen, en noir et violet du site, avec une coupe dédiée aux petites tailles et une version inversée amincie.",
+  "next_steps": [
+    "Valider l'expression (validée ou sourcil levé)",
+    "Lever l'interdit de PRODUCT.md et DESIGN.md",
+    "Intégrer le kit au site"
+  ]
+}

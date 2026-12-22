@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquettes studio</title>
+<style>
+  @font-face { font-family: "Barlow"; src: url("../../../public/fonts/barlow-400-latin.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Barlow"; src: url("../../../public/fonts/barlow-600-latin.woff2") format("woff2"); font-weight: 600; }
+  @font-face { font-family: "Barlow Condensed"; src: url("../../../public/fonts/barlow-condensed-800-latin.woff2") format("woff2"); font-weight: 800; }
+  :root { --paper: #f3f4f6; --surface: #ffffff; --ink: #0b0e13; --muted: #454b56; --line: #d9dce1; --vio: #7a2fa3; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #e6e8eb; color: var(--ink); font-family: "Barlow", system-ui, sans-serif; padding: 48px; width: 1600px; }
+  h1 { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 44px; text-transform: uppercase; letter-spacing: .01em; }
+  .sub { color: var(--muted); margin: 6px 0 32px; font-size: 18px; }
+  .label { font-family: "Barlow Condensed", sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; font-size: 14px; color: var(--muted); margin-bottom: 10px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  .full { grid-column: 1 / -1; }
+  /* en-tete du site */
+  .site { background: var(--paper); border-radius: 6px; overflow: hidden; border: 1px solid var(--line); }
+  .bar { background: var(--surface); display: flex; align-items: center; gap: 32px; padding: 16px 32px; border-bottom: 1px solid var(--line); }
+  .bar img { height: 44px; }
+  .bar nav { display: flex; gap: 26px; margin-left: 12px; font-weight: 600; font-size: 17px; }
+  .bar nav span:first-child { background: var(--ink); color: var(--paper); padding: 4px 10px; border-radius: 4px; }
+  .cta { margin-left: auto; background: var(--vio); color: #fff; font-family: "Barlow Condensed", sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; padding: 14px 26px; border-radius: 6px; font-size: 17px; }
+  .hero { display: flex; align-items: center; gap: 40px; padding: 48px 56px; }
+  .hero h2 { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 76px; line-height: .94; text-transform: uppercase; }
+  .hero h2 u { text-decoration-color: var(--vio); text-decoration-thickness: 8px; text-underline-offset: 8px; }
+  .hero p { color: var(--muted); font-size: 20px; margin-top: 18px; max-width: 34ch; }
+  .hero img { width: 260px; margin-left: auto; }
+  /* carte de visite */
+  .cards { display: flex; gap: 24px; }
+  .card { width: 340px; height: 200px; border-radius: 10px; box-shadow: 0 1px 0 rgba(0,0,0,.08); padding: 24px; position: relative; }
+  .card.recto { background: var(--ink); display: grid; place-items: center; }
+  .card.recto img { height: 120px; }
+  .card.verso { background: var(--surface); }
+  .card.verso img { height: 34px; }
+  .card .nom { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 26px; text-transform: uppercase; margin-top: 22px; }
+  .card .role { color: var(--muted); font-size: 15px; }
+  .card .co { position: absolute; bottom: 22px; left: 24px; font-size: 14px; }
+  /* signature */
+  .mail { background: var(--surface); border-radius: 6px; border: 1px solid var(--line); padding: 28px 32px; font-size: 16px; }
+  .mail .corps { color: var(--muted); margin-bottom: 22px; }
+  .sig { display: flex; gap: 18px; align-items: center; border-top: 1px solid var(--line); padding-top: 18px; }
+  .sig img { height: 64px; }
+  .sig b { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 22px; text-transform: uppercase; display: block; }
+  .sig .lien { color: var(--vio); font-weight: 600; }
+  /* devis */
+  .devis { background: var(--surface); border-radius: 4px; border: 1px solid var(--line); padding: 36px 40px; font-size: 15px; }
+  .devis .tete { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 3px solid var(--ink); padding-bottom: 18px; }
+  .devis .tete img { height: 48px; }
+  .devis .num { text-align: right; }
+  .devis .num b { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 28px; text-transform: uppercase; display: block; }
+  .devis table { width: 100%; border-collapse: collapse; margin-top: 22px; }
+  .devis th { text-align: left; font-family: "Barlow Condensed", sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; font-size: 13px; color: var(--muted); border-bottom: 1px solid var(--line); padding: 8px 0; }
+  .devis td { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .devis td:last-child, .devis th:last-child { text-align: right; }
+  .devis .total { text-align: right; margin-top: 16px; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 24px; }
+  .devis .mention { color: var(--muted); font-size: 13px; margin-top: 14px; }
+  /* stickers */
+  .stickers { display: flex; gap: 36px; align-items: center; padding: 28px; background: #c9ccd2; border-radius: 6px; }
+  .st { background: #fff; border-radius: 50%; padding: 22px; box-shadow: 0 2px 0 rgba(0,0,0,.15); display: grid; place-items: center; }
+  .st img { width: 150px; height: 150px; }
+  .st.dark { background: var(--ink); }
+  .st.pill { border-radius: 999px; padding: 18px 30px; }
+  .st.pill img { width: 300px; height: auto; }
+  .st.tilt { transform: rotate(-8deg); }
+</style>
+</head>
+<body>
+  <h1>BLF Lab's, Erlen en situation</h1>
+  <p class="sub">Maquettes de travail. Coordonnées et montants du devis fictifs, à titre d'exemple.</p>
+  <div class="grid">
+    <div class="full">
+      <div class="label">En-tête du site beloucif.com</div>
+      <div class="site">
+        <div class="bar">
+          <img src="../lockups/blf-labs-horizontal.svg" alt="BLF Lab's">
+          <nav><span>Services</span><span>Tarifs</span><span>Méthode</span><span>Réalisations</span><span>Contact</span></nav>
+          <span class="cta">Démarrer un projet</span>
+        </div>
+        <div class="hero">
+          <div>
+            <h2>Votre site, votre app,<br>et les <u>clés</u> avec.</h2>
+            <p>Un développeur indépendant en Île-de-France, du cadrage à la remise des clés.</p>
+          </div>
+          <img src="../poses/erlen-accueil.svg" alt="">
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="label">Carte de visite, recto et verso</div>
+      <div class="cards">
+        <div class="card recto"><img src="../lockups/blf-labs-empile-inverse.svg" alt="BLF Lab's"></div>
+        <div class="card verso">
+          <img src="../lockups/blf-labs-horizontal.svg" alt="BLF Lab's">
+          <div class="nom">Adam Beloucif</div>
+          <div class="role">Développeur, fondateur</div>
+          <div class="co">beloucif.com</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="label">Signature mail</div>
+      <div class="mail">
+        <p class="corps">Bonjour, vous trouverez le devis en pièce jointe. Bonne journée.</p>
+        <div class="sig">
+          <img src="../master/erlen-symbole-petite-taille.svg" alt="">
+          <div><b>Adam Beloucif</b>BLF Lab's, studio de développement<br><span class="lien">beloucif.com</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="full">
+      <div class="label">Devis</div>
+      <div class="devis">
+        <div class="tete">
+          <img src="../lockups/blf-labs-horizontal.svg" alt="BLF Lab's">
+          <div class="num"><b>Devis</b>N° EXEMPLE-001<br>Client : Société Exemple</div>
+        </div>
+        <table>
+          <tr><th>Prestation</th><th>Montant</th></tr>
+          <tr><td>Cadrage et maquette</td><td>000,00 €</td></tr>
+          <tr><td>Développement du site</td><td>000,00 €</td></tr>
+          <tr><td>Remise des clés : code, domaine et accès</td><td>Inclus</td></tr>
+        </table>
+        <div class="total">Total : 000,00 €</div>
+        <p class="mention">Montants fictifs. Les mentions légales du devis restent celles du gabarit actuel du site.</p>
+      </div>
+    </div>
+    <div class="full">
+      <div class="label">Autocollants</div>
+      <div class="stickers">
+        <div class="st"><img src="../master/erlen-symbole.svg" alt=""></div>
+        <div class="st dark tilt"><img src="../master/erlen-symbole-inverse.svg" alt=""></div>
+        <div class="st"><img src="../poses/erlen-projet-livre.svg" alt=""></div>
+        <div class="st pill"><img src="../lockups/blf-labs-horizontal.svg" alt="BLF Lab's"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
